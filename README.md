@@ -14,6 +14,8 @@
 
 观图辨色 · 循俞定位 · 依气调之
 
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)
+
 </div>
 
 ---
@@ -51,6 +53,8 @@
 ## 版权与许可
 
 本书文字与插图由 **孙云良（邋遢孙）** 创作并享有著作权，以 **[知识共享 署名-非商业性使用-禁止演绎 4.0 国际许可协议（CC BY-NC-ND 4.0）](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)** 开放共享，协议全文见 [LICENSE](LICENSE)。
+
+`SPDX-License-Identifier: CC-BY-NC-ND-4.0`
 
 您可以自由地：
 
