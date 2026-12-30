@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Licensed under CC BY-NC-ND 4.0."
+title: "《应痧图刮痧法》第四版 · Yingshatu Gua Sha Method (4th Edition)"
+type: book
+authors:
+  - family-names: Sun
+    given-names: Yunliang
+    alias: 邋遢孙
+    orcid: "https://orcid.org/0009-0006-3061-7943"
+version: "4.0"
+date-released: "2026-12-30"
+license: CC-BY-NC-ND-4.0
+license-url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+doi: 10.5281/zenodo.25774476
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25774476
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25774477
+    description: "Version 4.0 DOI"
+repository-code: "https://github.com/latasun/yingshatu"
+url: "https://100065.xyz"
+keywords:
+  - 应痧图
+  - 应痧图刮痧法
+  - 五脏俞刮痧法
+  - 刮痧
+  - 中医外治
+  - 非物质文化遗产
+  - Yingshatu
+  - Gua Sha
+  - traditional Chinese medicine
+  - intangible cultural heritage
+abstract: "《应痧图刮痧法》第四版定稿全文（11 篇、15 幅插图）。作者孙云良（号邋遢孙），传统医药类非物质文化遗产“五脏俞刮痧法”代表性传承人、临沂市中医药特色疗法“应痧图”项目持有人。全书文字与插图以 CC BY-NC-ND 4.0 许可开放共享。"
