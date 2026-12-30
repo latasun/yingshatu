@@ -16,6 +16,7 @@
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774477.svg)](https://doi.org/10.5281/zenodo.25774477)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--3061--7943-A6CE39.svg)](https://orcid.org/0009-0006-3061-7943)
 
 </div>
 
@@ -111,3 +112,5 @@
 《应痧图刮痧法》第四版已在 Zenodo 正式存档，引用本版请使用 DOI：**[10.5281/zenodo.25774477](https://doi.org/10.5281/zenodo.25774477)**（本书全部版本的概念 DOI：10.5281/zenodo.25774476）。
 
 > 孙云良：《应痧图刮痧法》第四版，2026 年，Zenodo，https://doi.org/10.5281/zenodo.25774477 。
+
+作者 ORCID iD：**[0009-0006-3061-7943](https://orcid.org/0009-0006-3061-7943)**
