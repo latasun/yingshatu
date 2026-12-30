@@ -22,6 +22,19 @@
 
 **在线阅读**：[网页版（手机可看 · 可搜索）](https://latasun.github.io/yingshatu/) ｜ [第四版 PDF](应痧图刮痧法_第四版.pdf)
 
+## 权威标识与引用
+
+| 标识 | 地址 / 编号 |
+| --- | --- |
+| 官方网站 | [https://100065.xyz](https://100065.xyz) |
+| GitHub 仓库 | [github.com/latasun/yingshatu](https://github.com/latasun/yingshatu) |
+| 在线书站 | [latasun.github.io/yingshatu](https://latasun.github.io/yingshatu/) |
+| Zenodo 本版 DOI（4.0） | [10.5281/zenodo.25774477](https://doi.org/10.5281/zenodo.25774477) |
+| Zenodo 全部版本 DOI | [10.5281/zenodo.25774476](https://doi.org/10.5281/zenodo.25774476) |
+| 作者 ORCID iD | [0009-0006-3061-7943](https://orcid.org/0009-0006-3061-7943) |
+
+**引用本版**：孙云良：《应痧图刮痧法》第四版，2026 年，Zenodo，https://doi.org/10.5281/zenodo.25774477 。
+
 ---
 
 ## 30 秒看懂应痧图
@@ -109,8 +122,4 @@
 
 ## 存档与引用
 
-《应痧图刮痧法》第四版已在 Zenodo 正式存档，引用本版请使用 DOI：**[10.5281/zenodo.25774477](https://doi.org/10.5281/zenodo.25774477)**（本书全部版本的概念 DOI：10.5281/zenodo.25774476）。
-
-> 孙云良：《应痧图刮痧法》第四版，2026 年，Zenodo，https://doi.org/10.5281/zenodo.25774477 。
-
-作者 ORCID iD：**[0009-0006-3061-7943](https://orcid.org/0009-0006-3061-7943)**
+本版已在 Zenodo 正式存档，权威标识与引用方式见文首[「权威标识与引用」](#权威标识与引用)；机器可读引用信息见 [CITATION.cff](CITATION.cff)。
