@@ -15,6 +15,7 @@
 观图辨色 · 循俞定位 · 依气调之
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774477.svg)](https://doi.org/10.5281/zenodo.25774477)
 
 </div>
 
@@ -104,3 +105,9 @@
 | 第二版 | 2019 年除夕 | 定名“邋遢孙猜想” |
 | 第一版 | 2016 年夏 | 增补理论章节 |
 | 原图 | 2015 年秋 | 五脏对应五色区域的框架雏形 |
+
+## 存档与引用
+
+《应痧图刮痧法》第四版已在 Zenodo 正式存档，引用本版请使用 DOI：**[10.5281/zenodo.25774477](https://doi.org/10.5281/zenodo.25774477)**（本书全部版本的概念 DOI：10.5281/zenodo.25774476）。
+
+> 孙云良：《应痧图刮痧法》第四版，2026 年，Zenodo，https://doi.org/10.5281/zenodo.25774477 。
