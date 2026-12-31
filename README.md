@@ -123,3 +123,6 @@
 ## 存档与引用
 
 本版已在 Zenodo 正式存档，权威标识与引用方式见文首[「权威标识与引用」](#权威标识与引用)；机器可读引用信息见 [CITATION.cff](CITATION.cff)。
+
+
+**知识图谱索引（Wikidata）**：[五脏俞刮痧法 Q143413042](https://www.wikidata.org/wiki/Q143413042) ｜ [孙云良 Q143413147](https://www.wikidata.org/wiki/Q143413147) ｜ [应痧图刮痧法 Q143413188](https://www.wikidata.org/wiki/Q143413188)
